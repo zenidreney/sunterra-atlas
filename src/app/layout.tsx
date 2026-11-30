@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
-import MapView from "@/components/map/MapView";
 import Footer from "@/components/layout/Footer";
 import TopBar from "@/components/layout/TopBar";
+import MapView from "@/components/map/MapView";
 import { LocationContextProvider } from "@/context/LocationContext";
 import { QueryProvider } from "./providers/QueryProvider";
 
